@@ -11,8 +11,8 @@ import lombok.Data;
  */
 @TableName("t_user")
 @Data
-public class User {
+public class UserDO {
     @TableId(type = IdType.AUTO)
     private Long id;
-    private String uname;
+    private String name;
 }
